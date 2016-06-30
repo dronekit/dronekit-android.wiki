@@ -3,7 +3,7 @@
 [[images/linking a custom ClientLib step 1.jpg]]  
 2. After you have rebuilt your project copy the `dronekit-android.x.x.x.aar` file located in your `build/outputs/aar` folder.  
 [[images/linking a custom ClientLib step 2.jpg]]  
-3. Next copy `dronekit-android.x.x.x.aar` from the outputs folder of Dronekit-Android to the `libs` folder of the Android project you want to use it with.  
+3. Next paste `dronekit-android.x.x.x.aar` from the outputs folder of Dronekit-Android in the `libs` folder of the Android project you want to use it with.  
 [[images/linking a custom ClientLib step 3.jpg]]  
 4. Open the `build.gradle` file located in your Android and add the line `compile(name:'dronekit-android.x.x.x', ext:'aar')` to your list of dependencies and delete any previous Dronekit-Android dependencies (ie. `compile dronekit-android:x.x.x`).  
 [[images/linking a custom ClientLib step 4.jpg]]  
