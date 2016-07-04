@@ -1,4 +1,4 @@
-1. Build your modified version of Dronekit-Android `Build > Rebuild Project`.  
+1. Build your modified version of Dronekit-Android `Build > Rebuild Project`. Make sure that your version name is different than the original dronekit.
 (If this fails you may want to try doing a clean build `Build > Clean Project`)
 [[images/linking a custom ClientLib step 1.jpg]]  
 2. After you have rebuilt your project copy the `dronekit-android.x.x.x.aar` file located in your `build/outputs/aar` folder.  
